@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Untuk Kamu 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- SCENE 1 -->
+<section id="scene1" class="scene">
+  <div class="sun" onclick="showLetter()">☀️</div>
+  <p class="hint">pencet mataharinya ya ☀️</p>
+
+  <div id="letter" class="letter hidden">
+    <p>
+      hai salsaaa 🌸  
+      selamat ulang tahun yaa!!  
+
+      semoga hari kamu hangat seperti matahari ini ☀️  
+      dan penuh hal-hal kecil yang bikin kamu senyum 💖  
+
+      (dan jangan lupo traktir yy 😌)
+    </p>
+
+    <button onclick="nextScene()">lanjut ➜</button>
+  </div>
+</section>
+
+<!-- TRANSISI -->
+<div id="clouds" class="clouds hidden"></div>
+
+<!-- SCENE 2 -->
+<section id="scene2" class="scene hidden">
+
+  <!-- PROFIL IG -->
+  <div class="ig-profile">
+    <div class="avatar">👤</div>
+
+    <!-- 🔥 GANTI USERNAME DI SINI -->
+    <h3>@mawaddahsalsabilaaa</h3>
+
+    <a href="https://instagram.com/mawaddahsalsabilaaa" target="_blank" class="ig-btn">
+      buka instagram 💕
+    </a>
+  </div>
+
+  <p class="text">
+    jujur ya… punya kamu sebagai teman itu salah satu hal yang nggak pernah aku sesali 💖  
+
+    kamu mungkin nggak selalu sadar, tapi kehadiran kamu itu sering banget bikin hari jadi lebih ringan.  
+    bahkan di hari yang biasa aja, kamu bisa bikin semuanya terasa sedikit lebih baik.  
+
+    aku harap di umur kamu sekarang, kamu bisa lebih sayang sama diri sendiri,  
+    lebih percaya sama jalan yang kamu pilih, dan nggak terlalu keras sama diri kamu ya.  
+
+    kalau suatu hari kamu capek, nggak apa-apa berhenti sebentar—  
+    tapi jangan lupa lanjut lagi, karena kamu sejauh ini sudah hebat banget 🌸  
+
+    dan satu lagi…  
+    semoga kamu selalu punya alasan untuk tersenyum,  
+    walaupun itu cuma hal kecil (atau karena hal random kayak chat aneh 😌)
+  </p>
+
+  <button onclick="lastScene()">lanjut lagi ➜</button>
+</section>
+
+<!-- SCENE 3 -->
+<section id="scene3" class="scene hidden">
+  <div class="kids">👧🎂👧</div>
+  <p>selamat ulang tahun ya 💖</p>
+  <div class="balloons">🎈🎈🎈🎈🎈</div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
